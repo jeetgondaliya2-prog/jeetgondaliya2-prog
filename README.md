@@ -63,8 +63,9 @@
 # 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=jeetgondaliya2-prog&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=jeetgondaliya2-prog&show_icons=true&theme=tokyonight"/>
 </p>
+
 
 ---
 
