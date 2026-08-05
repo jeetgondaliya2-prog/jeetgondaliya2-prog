@@ -63,7 +63,7 @@
 # 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jeetgondaliya2-prog&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jeetgondaliya2-prog&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f85149&area=true&hide_border=true"/>
 </p>
 
 
