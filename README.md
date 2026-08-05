@@ -66,7 +66,7 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=jeetgondaliya2-prog&theme=chartreuse-dark&hide_border=true"/>
 
-</p>
+</p> 
 
 ---
 
